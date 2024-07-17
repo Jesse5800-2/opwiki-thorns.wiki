@@ -1,6 +1,5 @@
 
-
-![檀黎斗](https://i.postimg.cc/hjhq2W5W/0-AC46-F31-46-F7-40-AC-9-B7-F-800743-C95-B6-B.jpg)
+![Genm](https://i.postimg.cc/Twy3pDGD/EF86-A4-E9-4358-4-D0-A-9693-11488-E784327.jpg)
 
 
 群昵称：@Genm
